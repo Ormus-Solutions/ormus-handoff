@@ -1,0 +1,15 @@
+{
+  "name": "ormus-handoff",
+  "description": "One skill for Claude Code: /handoff writes the session state to a HANDOFF file",
+  "owner": {
+    "name": "Ormus.Solutions",
+    "url": "https://github.com/Ormus-Solutions"
+  },
+  "plugins": [
+    {
+      "name": "ormus-handoff",
+      "source": "./",
+      "description": "Session state capture for Claude Code: /handoff writes a HANDOFF file that a fresh session resumes from"
+    }
+  ]
+}

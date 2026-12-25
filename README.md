@@ -30,6 +30,8 @@
 
 > **Session state capture for Claude Code. Resume work tomorrow exactly where you left off — even on a different machine.**
 
+Install it with one line: see [Install](#install).
+
 A Claude Code skill that writes a complete handoff document at session end so a fresh session can pick up the thread without re-explaining context.
 
 ## Why
@@ -42,16 +44,31 @@ It also handles the harder cases: multi-machine sessions where you SSH'd into 3 
 
 ## Install
 
-Drop the skill into your Claude Code skills directory:
+One line, with the Claude Code CLI. It adds this repo as a plugin marketplace and installs the plugin from it:
 
 ```bash
-git clone https://github.com/HermeticOrmus/ormus-handoff ~/.claude/skills/handoff
+claude plugin install ormus-handoff --marketplace Ormus-Solutions/ormus-handoff
 ```
 
-Or as a Claude Code plugin:
+The same in two steps:
 
 ```bash
-claude plugin marketplace add HermeticOrmus/ormus-handoff
+claude plugin marketplace add Ormus-Solutions/ormus-handoff
+claude plugin install ormus-handoff@ormus-handoff
+```
+
+Installed as a plugin, the skill is named `ormus-handoff:handoff`.
+
+One line, with the `skills` CLI of the open agent skills ecosystem ([skills.sh](https://skills.sh)). It copies the skill into the project you run it in:
+
+```bash
+npx skills add Ormus-Solutions/ormus-handoff
+```
+
+Manual copy, as the fallback. Clone the repo into your Claude Code skills directory:
+
+```bash
+git clone https://github.com/Ormus-Solutions/ormus-handoff ~/.claude/skills/handoff
 ```
 
 Restart Claude Code so the skill registry picks it up.

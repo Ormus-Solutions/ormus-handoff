@@ -2,13 +2,13 @@
   "name": "ormus-handoff",
   "version": "1.0.0",
   "description": "Session state capture for Claude Code. Resume work tomorrow where you left off — even on a different machine.",
-  "author": "Diego Bodart / Ormus.Solutions",
-  "license": "MIT",
-  "homepage": "https://github.com/HermeticOrmus/ormus-handoff",
-  "repository": {
-    "type": "git",
-    "url": "https://github.com/HermeticOrmus/ormus-handoff.git"
+  "author": {
+    "name": "Ormus.Solutions",
+    "url": "https://github.com/Ormus-Solutions"
   },
+  "license": "MIT",
+  "homepage": "https://github.com/Ormus-Solutions/ormus-handoff",
+  "repository": "https://github.com/Ormus-Solutions/ormus-handoff",
   "keywords": [
     "claude-code",
     "claude",
@@ -18,11 +18,5 @@
     "session-management",
     "handoff",
     "ormus"
-  ],
-  "skills": [
-    {
-      "name": "handoff",
-      "path": "SKILL.md"
-    }
   ]
 }
